@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20116: The Grand Challenge of Ending Homelessness and Housing-Health Integration",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20116: The Grand Challenge of Ending Homelessness (Henwood et al., AASWSW Working Paper No. 9, 2015)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "homelessness",
+    "housing-first",
+    "social-medicine",
+    "hlth-20116"
+  ]
+}
